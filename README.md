@@ -1,20 +1,21 @@
 # Agent State Check
 
-Audit agent state schemas for persistence, reset, and user isolation risks.
-
 ![Agent State Check cover](assets/readme-cover.svg)
 
-## Finding map
+Audit agent state schemas for persistence, reset, and user isolation risks.
 
-![Workflow diagram](assets/readme-diagram.svg)
+`Python`
 
-## Signals
+## Start here
 
-- `persistent-state` - persistent state detected (high); review retention and deletion.
-- `missing-reset` - reset behavior missing (medium); add state reset path.
-- `missing-isolation` - user isolation unclear (low); scope state by user or tenant.
+```bash
+git clone https://github.com/mertefekurt/agent-state-check.git
+cd agent-state-check
+python -m pip install -e ".[dev]"
+agent-state-check examples/sample.txt
+```
 
-## Repo landmarks
+## Project map
 
 ```text
 .github/        CI workflow
@@ -23,11 +24,8 @@ src/            package source
 tests/          test coverage
 ```
 
-## Command path
+## Repository
 
-```bash
-git clone https://github.com/mertefekurt/agent-state-check.git
-cd agent-state-check
-python -m pip install -e ".[dev]"
-agent-state-check examples/sample.txt
-```
+[Open the source on GitHub →](https://github.com/mertefekurt/agent-state-check)
+
+[MIT License](LICENSE)
